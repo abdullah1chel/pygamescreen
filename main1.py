@@ -6,8 +6,6 @@ pygame.init()
 R = WIDTH, HEIGHT = (600, 600)
 screen = pygame.display.set_mode(R)
 
-# Player
-player = pygame.Rect(300, 300, 100, 100)
 
 # Game loop
 while True:
@@ -18,7 +16,3 @@ while True:
         if event.type == pygame.QUIT:
             exit()
 
-    # Rendern
-    screen.fill((255, 0, 2))
-    pygame.draw.rect(screen, (0, 255, 255), player)
-    pygame.display.flip()
